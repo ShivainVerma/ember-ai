@@ -1,0 +1,4 @@
+*.db
+__pycache__/
+workspace/
+.DS_Store

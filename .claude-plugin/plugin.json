@@ -1,0 +1,17 @@
+{
+  "name": "ember-ai",
+  "displayName": "Ember AI",
+  "version": "0.1.4",
+  "description": "Runs cold email outbound inside Claude: leads, scoring, research, emails, replies and reports, with a person approving what goes out.",
+  "author": { "name": "Shivain Verma", "url": "https://shivainverma.github.io" },
+  "license": "MIT",
+  "keywords": ["outbound", "cold-email", "lead-generation", "gtm", "clay"],
+  "userConfig": {
+    "workspace": {
+      "type": "directory",
+      "title": "Ember AI workspace",
+      "description": "Folder that holds your clients, leads and records. Keep it private.",
+      "default": "~/EmberAI"
+    }
+  }
+}

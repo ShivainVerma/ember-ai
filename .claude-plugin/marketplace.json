@@ -1,0 +1,11 @@
+{
+  "name": "ember",
+  "owner": { "name": "Shivain Verma", "url": "https://shivainverma.github.io" },
+  "plugins": [
+    {
+      "name": "ember-ai",
+      "source": "./",
+      "description": "Runs cold email outbound inside Claude: leads, scoring, research, emails, replies and reports, with a person approving what goes out."
+    }
+  ]
+}
