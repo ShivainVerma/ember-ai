@@ -6,9 +6,14 @@ Status: early version. The rules engine has 60 automated tests, and the send, re
 
 ## Install
 
+In Claude Code, run these two commands:
+
 ```
-/plugin install ember-ai --marketplace ShivainVerma/ember-ai
+/plugin marketplace add ShivainVerma/ember-ai
+/plugin install ember-ai@ember
 ```
+
+Then connect Gmail in Claude (the Gmail connector, or Gmail through Zapier) and run `/ember-ai:setup`.
 
 ## What decides what
 
